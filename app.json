@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Little Lemon",
+    "slug": "little-lemon",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF9F3",
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
